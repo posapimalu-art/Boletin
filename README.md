@@ -1,0 +1,2 @@
+# Boletin
+Informacion sobre SGSST
